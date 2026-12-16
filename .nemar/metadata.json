@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Chamanzar2020: Ultra high-density EEG of interictal migraine and controls during visual, auditory stimulation and rest",
-  "description": "Ultra high-density 128-channel EEG recorded from 18 individuals with migraine (interictal) and 21 healthy controls. Recordings include steady-state visual evoked potential (SSVEP) and steady-state auditory evoked potential (SSAEP) tasks at 4 and 6 Hz, as well as eyes-open resting state. The data support analyses of cortical coherence abnormalities in migraine.",
-  "methods_description": "Recorded with a 128-channel BioSemi ActiveTwo system at 512 Hz (24-bit) using a custom ultra-high-density cap (~14 mm spacing) over occipital, parietal and frontal areas, inside a Faraday cage. Tasks comprised flickering vertical gratings (SSVEP), amplitude-modulated 1 kHz tones (SSAEP) and eyes-open rest with a fixation cross. Roughly 10% of trials were attention trials requiring a key press. Auxiliary channels included EOG, ECG, GSR, respiration, plethysmography and temperature.",
+  "description": "Ultra high-density 128-channel EEG recorded from 18 individuals with migraine (interictal) and 21 healthy controls during steady-state visual and auditory stimulation and eyes-open rest. A custom BioSemi cap with roughly 14 mm electrode spacing covered occipital, parietal and frontal regions. The data support analyses of cortical coherence abnormalities in migraine.",
+  "methods_description": "Recordings used a 128-channel BioSemi ActiveTwo system at 512 Hz inside a Faraday cage, with auxiliary EOG, ECG, GSR, respiration, plethysmography and temperature channels. Tasks were SSVEP (vertical grating flickering at 4 or 6 Hz), SSAEP (1 kHz tone amplitude-modulated at 4 or 6 Hz) and eyes-open resting blocks with a fixation cross. About 10% of trials were attention trials requiring a key press.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -44,26 +44,20 @@
     {
       "term": "Migraine Disorders",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D008881"
     },
     {
-      "term": "Evoked Potentials, Visual",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
+      "term": "high-density EEG"
     },
     {
-      "term": "Evoked Potentials, Auditory",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005072"
-    },
-    {
-      "term": "ultra high-density EEG"
-    },
-    {
-      "term": "SSVEP"
+      "term": "steady-state evoked potentials"
     },
     {
       "term": "resting state"
+    },
+    {
+      "term": "coherence"
     }
   ],
   "related_identifiers": [
@@ -121,6 +115,7 @@
   "formats": [
     ".DS_Store",
     ".bdf",
+    ".html",
     ".json",
     ".m",
     ".mat",
@@ -132,5 +127,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "a0608ce583316f1011178653e560cdde71745aeda69e7b65f7735f5efab496ad"
+  "source_hash": "0c92ff92721f79c22aa45a61fbceaeacda130acc5d61a7cd3795a2da1ba74c10"
 }
