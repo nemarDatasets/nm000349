@@ -33,7 +33,7 @@
   "SourceDatasets": [
     {
       "URL": "https://kilthub.cmu.edu/articles/dataset/12636731",
-      "DOI": "doi:10.1184/R1/12636731",
+      "DOI": "10.1184/R1/12636731",
       "Version": "v1 (2020-07-21)"
     }
   ],
